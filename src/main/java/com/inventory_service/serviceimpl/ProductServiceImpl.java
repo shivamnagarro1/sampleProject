@@ -58,4 +58,9 @@ public class ProductServiceImpl implements ProductService
         context.setStrategy(new SearchByCategoryStrategy());
         return context.executeSearch(productRepository, category);
     }
+
+    private void solve()
+    {
+        System.out.println("Hello");
+    }
 }
